@@ -8,5 +8,29 @@
     volumes:
       - mongo_data:/data/db
 
+  neo4j:
+    image: neo4j:5
+    container_name: iot_neo4j
+    ports:
+      - "7474:7474"   # browser UI
+      - "7687:7687"   # Bolt (code)
+    environment:
+      - NEO4J_AUTH=neo4j/password123
+      - NEO4J_server_memory_heap_max__size=1G
+      - NEO4J_server_memory_pagecache_size=512M
+    volumes:
+      - neo4j_data:/data
+
+  redis:
+    image: redis:7
+    container_name: iot_redis
+    command: ["redis-server", "--maxmemory", "512mb"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+
 volumes:
   mongo_data:
+  neo4j_data:
+  redis_data:
