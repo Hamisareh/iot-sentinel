@@ -1,0 +1,5 @@
+,no_index_s,with_index_s,speedup_x
+Q1 flows of one IP,1.111,0.138,8.1
+Q2 malicious TCP,1.716,0.661,2.6
+Q3 scenario + label,1.575,0.047,33.5
+Q4 one-hour window,1.861,0.003,620.3
