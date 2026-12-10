@@ -17,3 +17,8 @@ data/processed/
 
 # Logs
 *.log
+
+# Sample and local databases
+data/sample/
+*.parquet
+*.duckdb
