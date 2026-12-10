@@ -1,10 +1,14 @@
+import os
 import time
 from pathlib import Path
 import pyarrow as pa
 import pyarrow.parquet as pq
 from pymongo import MongoClient
 
-SAMPLE = Path(r"D:\IoT-23-Dataset\processed\sample\sample.parquet")
+ROOT = Path(__file__).resolve().parent.parent
+SAMPLE = Path(os.getenv("SAMPLE_PATH", ROOT / "data" / "sample" / "sample.parquet"))
+if not SAMPLE.exists():
+    raise SystemExit(f"Sample not found: {SAMPLE}\nPut sample.parquet in data/sample/")
 BATCH = 50_000
 
 RENAME = {"id.orig_h": "src_ip", "id.orig_p": "src_port",
