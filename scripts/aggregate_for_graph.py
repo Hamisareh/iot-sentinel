@@ -3,9 +3,9 @@ import time
 from pathlib import Path
 import duckdb
 
-FULL = Path(r"D:\IoT-23-Dataset\processed\full_dataset")
-OUT = Path(r"D:\IoT-23-Dataset\processed\export")
-TMP = Path(r"D:\IoT-23-Dataset\duckdb_temp")
+FULL = Path(r"C:\Users\sarah\Downloads\IoT-23-Dataset\processed\full_dataset")#D:\IoT-23-Dataset\processed\full_dataset
+OUT = Path(r"C:\Users\sarah\Downloads\IoT-23-Dataset\processed\export")#D:\IoT-23-Dataset\processed\export
+TMP = Path(r"C:\Users\sarah\Downloads\IoT-23-Dataset\duckdb_temp")#D:\IoT-23-Dataset\duckdb_temp
 MAX_EDGES = 2_000_000
 MIN_FREE_GB = 60        # refuse to start below this
 RESERVE_GB = 20         # always keep this much free: DuckDB temp files are capped below it

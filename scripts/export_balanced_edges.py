@@ -1,7 +1,7 @@
 from pathlib import Path
 import duckdb
 
-OUT = Path(r"D:\IoT-23-Dataset\processed\export")
+OUT = Path(r"C:\Users\sarah\Downloads\IoT-23-Dataset\processed\export")#D:\IoT-23-Dataset\processed\export
 PER_CLASS = 1_000_000
 
 con = duckdb.connect(str(OUT / "agg.duckdb"), read_only=True)

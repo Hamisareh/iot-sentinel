@@ -1,5 +1,5 @@
 import duckdb
-OUT = r"D:\IoT-23-Dataset\processed\export"
+OUT = r"C:\Users\sarah\Downloads\IoT-23-Dataset\processed\export"#D:\IoT-23-Dataset\processed\export
 
 con = duckdb.connect(OUT + r"\agg.duckdb", read_only=True)
 print(con.execute("""
