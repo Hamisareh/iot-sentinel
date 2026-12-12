@@ -1,0 +1,17 @@
+scenario,benign_recall,malicious_recall,roc_auc,est_real_benign_flows,consistent_with_others
+CTU-IoT-Malware-Capture-1-1,0.9139,0.5401,0.9085,468749,False
+CTU-IoT-Malware-Capture-17-1,0.9993,1.0,1.0,31438,True
+CTU-IoT-Malware-Capture-3-1,1.0,0.8068,0.9162,4536,False
+CTU-IoT-Malware-Capture-33-1,0.0162,0.9998,0.6486,1379617,False
+CTU-IoT-Malware-Capture-34-1,0.9662,0.0122,0.9428,1923,False
+CTU-IoT-Malware-Capture-35-1,0.0009,0.0298,0.0008,8263298,False
+CTU-IoT-Malware-Capture-36-1,0.9992,0.9994,1.0,2663,True
+CTU-IoT-Malware-Capture-39-1,0.9985,0.0,0.9985,7337,False
+CTU-IoT-Malware-Capture-43-1,0.0,0.9986,0.9985,20643860,False
+CTU-IoT-Malware-Capture-48-1,0.9946,0.501,0.9904,3734,False
+CTU-IoT-Malware-Capture-49-1,0.9984,0.9998,0.9996,3665,True
+CTU-IoT-Malware-Capture-52-1,0.9994,0.9999,1.0,1794,True
+CTU-IoT-Malware-Capture-60-1,0.2027,1.0,0.2032,2476,False
+CTU-IoT-Malware-Capture-7-1,0.9984,0.995,0.9976,75955,True
+CTU-IoT-Malware-Capture-8-1,1.0,0.0,0.9991,2181,False
+CTU-IoT-Malware-Capture-9-1,0.9928,0.4028,0.5778,22548,False

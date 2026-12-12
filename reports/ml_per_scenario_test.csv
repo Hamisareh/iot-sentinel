@@ -1,0 +1,4 @@
+scenario,rows,benign,malicious,benign_recall,malicious_recall,accuracy
+CTU-IoT-Malware-Capture-43-1,199955,100335,99620,0.0,0.9986,0.4975
+CTU-IoT-Malware-Capture-49-1,103436,3665,99771,0.997,0.9998,0.9997
+CTU-IoT-Malware-Capture-9-1,122800,22548,100252,0.9924,0.9999,0.9985

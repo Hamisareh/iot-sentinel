@@ -1,0 +1,4 @@
+experiment,train_rows,accuracy,benign_recall,malicious_recall,macro_f1,roc_auc,pr_auc_benign
+scenario split (main),1576659,0.7638,0.2057,0.9994,0.5985,0.9187,0.7421
+random split,1576659,0.9524,0.9987,0.9338,0.9443,0.99,0.9655
+temporal split (last 30 % of each capture),1401987,0.9513,0.9979,0.9324,0.9431,0.9913,0.9694
