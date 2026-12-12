@@ -1,0 +1,6 @@
+{
+    "total_flows": 251740965,
+ "malicious_flows": 220887611,
+  "benign_flows": 30853354,
+   "scenarios": 22
+}
