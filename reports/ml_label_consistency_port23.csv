@@ -1,0 +1,5 @@
+scenario,flows_in_sample,est_real_flows,est_real_malicious,malicious_%
+CTU-IoT-Malware-Capture-1-1,32947,177740.0,177740.16931,100.0
+CTU-IoT-Malware-Capture-35-1,50370,4161765.0,0.0,0.0
+CTU-IoT-Malware-Capture-43-1,100330,20642831.0,0.0,0.0
+CTU-IoT-Malware-Capture-9-1,59867,3804994.0,3804993.8591500004,100.0

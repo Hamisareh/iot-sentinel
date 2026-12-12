@@ -1,0 +1,9 @@
+held_out,A_benign_recall,B_benign_recall,A_malicious_recall,B_malicious_recall,A_macro_f1,B_macro_f1
+CTU-IoT-Malware-Capture-1-1,0.9139,0.914,0.5401,0.8666,0.7165,0.8901
+CTU-IoT-Malware-Capture-9-1,0.9928,0.993,0.4028,1.0,0.5004,0.9978
+CTU-IoT-Malware-Capture-33-1,0.0162,0.0162,0.9998,0.9998,0.3507,0.3506
+CTU-IoT-Malware-Capture-7-1,0.9984,1.0,0.995,0.995,0.9964,0.9971
+CTU-IoT-Malware-Capture-17-1,0.9993,1.0,1.0,1.0,0.9998,1.0
+CTU-IoT-Malware-Capture-49-1,0.9984,0.9989,0.9998,0.9998,0.9981,0.9982
+CTU-IoT-Malware-Capture-43-1,0.0,0.0,0.9986,0.9986,0.3323,0.3323
+CTU-IoT-Malware-Capture-35-1,0.0009,0.0009,0.0298,0.0,0.0151,0.0004

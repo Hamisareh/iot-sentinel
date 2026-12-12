@@ -1,0 +1,93 @@
+{
+  "task": "binary classification: benign (0) vs malicious (1)",
+  "trained_at": "2026-12-12T14:22:59+00:00",
+  "sklearn_version": "1.10.0",
+  "training_data": "stratified sample (<= 100,000 flows per scenario and label), data/sample/sample.parquet",
+  "train_scenarios": [
+    "CTU-Honeypot-Capture-4-1",
+    "CTU-Honeypot-Capture-5-1",
+    "CTU-IoT-Malware-Capture-1-1",
+    "CTU-IoT-Malware-Capture-17-1",
+    "CTU-IoT-Malware-Capture-20-1",
+    "CTU-IoT-Malware-Capture-21-1",
+    "CTU-IoT-Malware-Capture-3-1",
+    "CTU-IoT-Malware-Capture-33-1",
+    "CTU-IoT-Malware-Capture-34-1",
+    "CTU-IoT-Malware-Capture-35-1",
+    "CTU-IoT-Malware-Capture-36-1",
+    "CTU-IoT-Malware-Capture-39-1",
+    "CTU-IoT-Malware-Capture-42-1",
+    "CTU-IoT-Malware-Capture-44-1",
+    "CTU-IoT-Malware-Capture-48-1",
+    "CTU-IoT-Malware-Capture-52-1",
+    "CTU-IoT-Malware-Capture-60-1",
+    "CTU-IoT-Malware-Capture-7-1",
+    "CTU-IoT-Malware-Capture-8-1",
+    "Somfy-01"
+  ],
+  "test_scenarios": [
+    "CTU-IoT-Malware-Capture-43-1",
+    "CTU-IoT-Malware-Capture-9-1",
+    "CTU-IoT-Malware-Capture-49-1"
+  ],
+  "train_rows": 1576659,
+  "numeric_features": [
+    "id.resp_p",
+    "duration",
+    "missed_bytes",
+    "orig_pkts",
+    "orig_ip_bytes",
+    "resp_pkts",
+    "resp_ip_bytes",
+    "has_duration"
+  ],
+  "categorical_features": [
+    "proto",
+    "conn_state"
+  ],
+  "raw_required_fields": [
+    "id.resp_p",
+    "missed_bytes",
+    "orig_pkts",
+    "orig_ip_bytes",
+    "resp_pkts",
+    "resp_ip_bytes",
+    "proto",
+    "conn_state"
+  ],
+  "raw_optional_fields": [
+    "duration"
+  ],
+  "preparation": "has_duration = 1 if duration is available else 0; missing duration is replaced by -1",
+  "random_forest_params": {
+    "n_estimators": 100,
+    "max_depth": 15,
+    "min_samples_leaf": 20,
+    "max_samples": 0.2,
+    "class_weight": "balanced",
+    "n_jobs": 2,
+    "random_state": 42
+  },
+  "metrics_test_scenarios": {
+    "benign_precision": 0.9936,
+    "benign_recall": 0.2057,
+    "benign_f1": 0.3409,
+    "malicious_precision": 0.7487,
+    "malicious_recall": 0.9994,
+    "malicious_f1": 0.8561,
+    "macro_f1": 0.5985,
+    "accuracy": 0.7638,
+    "w_benign_precision": 0.289,
+    "w_benign_recall": 0.0013,
+    "w_benign_f1": 0.0026,
+    "w_malicious_precision": 0.7384,
+    "w_malicious_recall": 0.9989,
+    "w_malicious_f1": 0.8491,
+    "w_macro_f1": 0.4259,
+    "w_accuracy": 0.7379,
+    "roc_auc": 0.9187,
+    "pr_auc_benign": 0.7421,
+    "pr_auc_malicious": 0.9491
+  },
+  "model_file_mb": 0.8
+}

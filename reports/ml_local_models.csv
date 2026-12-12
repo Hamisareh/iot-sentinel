@@ -1,0 +1,17 @@
+scenario,test_rows,pooled_benign_recall,local_benign_recall,pooled_malicious_recall,local_malicious_recall,local_macro_f1
+CTU-IoT-Malware-Capture-1-1,60242,0.9924,0.9859,0.6714,1.0,0.9928
+CTU-IoT-Malware-Capture-17-1,39486,1.0,1.0,1.0,0.9999,0.9999
+CTU-IoT-Malware-Capture-3-1,31189,0.9877,0.9963,0.9995,0.9991,0.9907
+CTU-IoT-Malware-Capture-33-1,59844,0.9999,1.0,0.9998,0.9998,0.9999
+CTU-IoT-Malware-Capture-34-1,6944,1.0,1.0,0.9997,0.9802,0.8537
+CTU-IoT-Malware-Capture-35-1,60096,0.9999,0.9999,0.9997,0.9998,0.9998
+CTU-IoT-Malware-Capture-36-1,30814,1.0,1.0,0.9995,1.0,1.0
+CTU-IoT-Malware-Capture-39-1,32052,0.999,1.0,1.0,1.0,1.0
+CTU-IoT-Malware-Capture-43-1,59987,1.0,1.0,1.0,1.0,1.0
+CTU-IoT-Malware-Capture-48-1,31245,0.995,0.997,0.9988,1.0,0.9992
+CTU-IoT-Malware-Capture-49-1,31031,1.0,0.998,0.9998,0.9998,0.9977
+CTU-IoT-Malware-Capture-52-1,30567,1.0,1.0,1.0,1.0,1.0
+CTU-IoT-Malware-Capture-60-1,30642,0.9985,1.0,1.0,1.0,0.9996
+CTU-IoT-Malware-Capture-7-1,52826,0.9975,0.9974,0.9986,1.0,0.9979
+CTU-IoT-Malware-Capture-8-1,3121,1.0,1.0,1.0,1.0,1.0
+CTU-IoT-Malware-Capture-9-1,36840,0.998,0.9995,0.389,0.9999,0.9997

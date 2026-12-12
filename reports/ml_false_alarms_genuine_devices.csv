@@ -1,0 +1,5 @@
+scenario,flows,false_alarms,false_alarm_%
+CTU-Honeypot-Capture-4-1,452,52,11.5
+CTU-Honeypot-Capture-5-1,1374,212,15.43
+Somfy-01,130,0,0.0
+TOTAL,1956,264,13.5
