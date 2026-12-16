@@ -9,4 +9,4 @@ Notebook	What it does
 06_ml_training	Random Forest, evaluation on unseen captures, diagnosis of the benign-class problem, comparison of protocols.
 07_label_audit	Audit of label consistency on the full dataset (exact counts, no sampling).
 
-Suggested reading order: 01 -> 02 -> 03 -> 04 -> 05 -> 05b -> 06 -> 07.
+Suggested reading order: 01 -> 02 -> 03 -> 04 -> 05b -> 05 -> 06 -> 07.
